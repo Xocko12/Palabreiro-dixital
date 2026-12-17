@@ -8,7 +8,7 @@ Referencias de liña sobre `src/norma/xeral.aff` no commit `2c533b37` (2026-11-0
 Ola,
 
 Estamos a construír un catálogo aberto do léxico galego con flexión e conxugación
-completas ([Dicionario galego aberto](https://github.com/Xocko12/Dicionario-galego),
+completas ([Palabreiro dixital](https://github.com/Xocko12/Palabreiro-dixital),
 GPL-3.0) a partir dos módulos `rag/gl` e `rag/volga` de hunspell-gl, e ao expandir
 *todas* as formas que xeran as regras de `norma/xeral.aff` (non só comprobar
 palabras soltas) atopamos unha serie de erros. Detallámolos por familias, coa

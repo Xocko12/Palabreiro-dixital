@@ -313,7 +313,7 @@ def construir_teclado(lemas, conx, frec, nomes, encl, capas) -> int:
 
     orde = sorted(formas.items(), key=lambda x: (-x[1], x[0]))
     with (saida / "gl_wordlist.combined").open("w", encoding="utf-8") as fh:
-        fh.write(f"dictionary=main:gl,locale=gl,description=Galego (Dicionario galego aberto),"
+        fh.write(f"dictionary=main:gl,locale=gl,description=Galego (Palabreiro dixital),"
                  f"date={int(time.time())},version=1\n")
         for forma, n in orde:
             fh.write(f" word={forma},f={escala(n)}\n")
@@ -487,13 +487,13 @@ def construir_glosario(lemas, conx, encl, capas, kobo: bool) -> None:
     if kobo:
         from pyglossary.glossary_v2 import ConvertArgs, Glossary
         Glossary.init()
-        info = {"name": "Dicionario galego aberto", "sourceLang": "gl", "targetLang": "gl",
-                "description": "Vocabulario da RAG con flexión e conxugación. GPL-3.0. https://github.com/Xocko12/Dicionario-galego",
+        info = {"name": "Palabreiro dixital", "sourceLang": "gl", "targetLang": "gl",
+                "description": "Vocabulario da RAG con flexión e conxugación. GPL-3.0. https://github.com/Xocko12/Palabreiro-dixital",
                 # AppleDict: identificador e créditos do paquete de Dictionary.app
                 "CFBundleIdentifier": "gal.dicionario-galego.aberto",
                 "copyright": "GPL-3.0 ou posterior. Vocabulario da RAG vía Hunspell-gl (Proxecto Trasno); "
                              "Wiktionary (CC BY-SA), Galnet (CC BY), Apertium (GPL)",
-                "author": "Dicionario galego aberto"}
+                "author": "Palabreiro dixital"}
         saidas = [
             (saida / "dicthtml-gl.zip", "Kobo"),                       # Kobo
             (DIST / "stardict" / "galego.ifo", "Stardict"),           # GoldenDict, apps de iOS/Android
@@ -680,7 +680,7 @@ def construir_hunspell(lemas, conx, nomes, encl, capas) -> int:
         for f, l in sorted(prohibidas.items()):
             fh.write(f"{f}\t{l}\n")
     (saida / "LEME.txt").write_text(
-        "Corrector ortográfico galego (Dicionario galego aberto, GPL-3.0).\n\n"
+        "Corrector ortográfico galego (Palabreiro dixital, GPL-3.0).\n\n"
         "macOS (Pages, Mail, Safari...): copiar gl_ES.dic e gl_ES.aff a ~/Library/Spelling/ (crear o cartafol se non existe),\n"
         "pechar e abrir as aplicacións e escoller «Galego» en Axustes do Sistema > Teclado > Ortografía (ou Editar > Ortografía).\n"
         "Se xa había outro gl_ES.dic/.aff nese cartafol, substituílo (só pode haber un par por lingua).\n"

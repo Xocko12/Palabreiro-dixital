@@ -394,7 +394,7 @@ def descargar() -> None:
             print(f"xa existe {destino}")
             continue
         print(f"descargando {url}")
-        peticion = urllib.request.Request(url, headers={"User-Agent": "dicionario-galego (github.com/Xocko12/Dicionario-galego)"})
+        peticion = urllib.request.Request(url, headers={"User-Agent": "palabreiro-dixital (github.com/Xocko12/Palabreiro-dixital)"})
         with urllib.request.urlopen(peticion) as resposta, destino.open("wb") as fh:
             while bloque := resposta.read(1 << 20):
                 fh.write(bloque)

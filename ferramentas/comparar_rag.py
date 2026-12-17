@@ -129,7 +129,7 @@ _excl = RAIZ / "docs" / "rag" / "excluidos.json"
 EXCLUIDOS = {k: v for k, v in json.loads(_excl.read_text(encoding="utf-8")).items() if not k.startswith("_")} if _excl.exists() else {}
 TIMBRE = re.compile(r"\s*\[[^\]]*\]")
 PORTLET = "com_ideit_ragportal_liferay_dictionary_NormalSearchPortlet"
-AXENTE = "dicionario-galego (https://github.com/Xocko12/Dicionario-galego)"
+AXENTE = "palabreiro-dixital (https://github.com/Xocko12/Palabreiro-dixital)"
 
 
 def _pedir_rag(lema: str, ficheiro: str, pausa: float) -> str | None:

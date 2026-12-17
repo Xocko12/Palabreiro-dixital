@@ -1,6 +1,6 @@
-# Dicionario galego aberto
+# Palabreiro dixital
 
-Catálogo aberto e completo das palabras do galego normativo, coa súa flexión e
+Dicionario galego aberto: catálogo completo das palabras do galego normativo, coa súa flexión e
 conxugación, pensado para construír ferramentas: teclados, dicionarios para
 lectores electrónicos, correctores, conxugadores, xogos…
 
